@@ -8,7 +8,6 @@ import ProjectSection from "./components/ProjectSection"
 import Footer from "./components/Footer"
 import { Monitor, Smartphone, Cpu } from 'lucide-react'
 import { SiFlutter, SiReact, SiGithub } from 'react-icons/si'
-import videoFile from './assets/YTDown_YouTube_ADA-APA-DENGAN-PESTA-BABI-FULL-MOVIE_Media_uc1_jz8YAHY_001_1080p.mp4'
 
 function App() {
   return (
@@ -90,18 +89,7 @@ function App() {
         </div>
       </section>
 
-      {/* Full Video Section */}
-      <section id="video" className="relative z-10 w-full overflow-hidden border-t border-white/10">
-        <video 
-          src={videoFile}
-          className="w-full h-auto object-cover"
-          controls
-          autoPlay
-          muted
-          loop
-          playsInline
-        />
-      </section>
+      
 
       <Footer />
     </main>
